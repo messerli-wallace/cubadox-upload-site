@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cubadox Uploads</title>
+  <meta name="description" content="Cubadox Uploads is a personal local command-line tool for publishing original videos to the Cubadox YouTube and TikTok accounts.">
+  <style>
+    :root { color-scheme: dark; --bg:#0c111d; --panel:#141c2e; --text:#e9eefc; --muted:#a7b4cf; --accent:#7ee787; --accent2:#79c0ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: radial-gradient(1100px 500px at 15% -10%, #1e3a5f 0%, transparent 60%), var(--bg); color:var(--text); line-height:1.6; }
+    main { max-width: 860px; margin: 0 auto; padding: 56px 24px 72px; }
+    .badge { display:inline-block; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); border:1px solid rgba(126,231,135,.35); border-radius:999px; padding:4px 12px; margin-bottom:18px; }
+    h1 { font-size: clamp(2.1rem, 6vw, 3.4rem); line-height:1.1; margin:0 0 16px; letter-spacing:-.02em; }
+    h2 { font-size:1.25rem; margin:0 0 10px; }
+    p { margin:0 0 14px; color:var(--muted); }
+    .lead { font-size:1.12rem; color:#d7e0f5; max-width: 680px; }
+    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:16px; margin:28px 0 8px; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.09); border-radius:14px; padding:18px 18px 16px; }
+    .card p { margin:0; font-size:.95rem; }
+    .links { margin-top:26px; display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; }
+    a { color:var(--accent2); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    footer { margin-top:42px; padding-top:18px; border-top:1px solid rgba(255,255,255,.09); font-size:.9rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px 18px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.88em; color:#c9d6f0; }
+    ul { color:var(--muted); padding-left:1.25em; }
+    li { margin-bottom:6px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="badge">Personal publishing tool</div>
+  <h1>Cubadox Uploads</h1>
+  <p class="lead">Cubadox Uploads is a private, local command-line tool used by the Cubadox channels to publish original short videos to YouTube (<a href="https://www.youtube.com/@cubadox365">@cubadox365</a>) and TikTok (<a href="https://www.tiktok.com/@cubadox">@cubadox</a>).</p>
+
+  <div class="cards">
+    <div class="card">
+      <h2>Local by design</h2>
+      <p>Runs on the operator's own computer. OAuth tokens and video files stay on that machine and are never sent to a Cubadox server.</p>
+    </div>
+    <div class="card">
+      <h2>Official APIs</h2>
+      <p>Uses the YouTube Data API v3 and the TikTok Content Posting API with the operator's explicit consent to upload the videos they choose.</p>
+    </div>
+    <div class="card">
+      <h2>No tracking</h2>
+      <p>No analytics, no advertising, no audience data collection, and no selling or sharing of personal data.</p>
+    </div>
+  </div>
+
+  <div class="links">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+    <a href="mailto:cubadox@gmail.com">cubadox@gmail.com</a>
+  </div>
+
+  <footer>
+    <span>&copy; 2026 Cubadox Uploads</span>
+    <span>Contact: <a href="mailto:cubadox@gmail.com">cubadox@gmail.com</a></span>
+  </footer>
+</main>
+</body>
+</html>
